@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "Avi"
+            }
+        ],
+        "Category": "",
+        "Description": "Rotating psychedelic & colorful wallpapers from Pexels",
+        "Icon": "preferences-desktop-color",
+        "Id": "com.avi.pexels",
+        "License": "GPLv3+",
+        "Name": "Avi's Pexels",
+        "Website": ""
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
